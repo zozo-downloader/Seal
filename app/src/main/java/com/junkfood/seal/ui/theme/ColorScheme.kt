@@ -156,7 +156,7 @@ data class FixedColorRoles(
     }
 }
 
-const val DEFAULT_SEED_COLOR = 0xa3d48d
+val DEFAULT_SEED_COLOR: Int = 0xFFFFB74D.toInt()
 
 /**
  * @return a [Color] generated using [Hct] algorithm, harmonized with `primary` color
