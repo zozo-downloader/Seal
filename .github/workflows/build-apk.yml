@@ -1,4 +1,4 @@
-name: Build Zozo APK
+name: Build Essam APK
 
 on:
   workflow_dispatch:
@@ -37,7 +37,7 @@ jobs:
       - name: Upload APKs as artifact
         uses: actions/upload-artifact@v4
         with:
-          name: zozo-apk
+          name: essam-apk
           path: app/build/outputs/apk/generic/release/*.apk
           if-no-files-found: error
 
@@ -45,6 +45,6 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ github.run_number }}
-          name: Zozo Downloader build ${{ github.run_number }}
+          name: Essam Downloader build ${{ github.run_number }}
           body: Rebranded build of Seal (GPL-3.0). App name, icon and theme colours changed for personal use.
           files: app/build/outputs/apk/generic/release/*.apk

@@ -1,4 +1,4 @@
-> **Zozo Downloader** is a personal rebranded build of [Seal](https://github.com/JunkFood02/Seal).
+> **Essam Downloader** is a personal rebranded build of [Seal](https://github.com/JunkFood02/Seal).
 > Only the app name, launcher icon and default theme colour are changed; the code is Seal's.
 > All credit belongs to JunkFood02 and the Seal contributors. Licensed GPL-3.0, same as upstream.
 > Ready-to-install APKs are on this repository's Releases page.
